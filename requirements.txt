@@ -1,0 +1,8 @@
+# Librerías de Python de la práctica Kafka
+# Instalar dentro del contenedor de Jupyter:  pip install -r requirements.txt
+kafka-python-ng>=2.2.2   # productores y consumidores de Kafka
+pymongo>=4.6             # conexión a MongoDB
+
+# PySpark NO se instala con pip: ya viene en la imagen quay.io/jupyter/pyspark-notebook,
+# y reinstalarlo podría dejar una versión distinta a la de Spark del contenedor.
+# pyspark
